@@ -1,4 +1,4 @@
 # PRACTICE-QUESTIONS                                                                                                                                                   
 * Includes Questions And Answer Code                                                                                                                                     
-* Languages is HTML and Javascript                                                                                                                                       
+* Using HTML and Javascript Language                                                                                                                                    
 * Focus on the Conditional Statements
