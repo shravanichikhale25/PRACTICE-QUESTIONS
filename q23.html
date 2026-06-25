@@ -1,0 +1,36 @@
+<!-- Write a program to display menu of food items using switch-->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <script>
+        var choice=Number(prompt("Enter your food item:- \n 1.Pizza \n 2.Burger \n 3.Noodles \n 4.Salad"))
+        switch (choice) 
+        {
+            case 1:
+                document.write("Pizza is for ₹250 \n");
+                document.write("\n Available in small and large size");
+                break;          
+            case 2:
+                document.write("Burger is for ₹180 \n");
+                document.write("\n Available in small and large size");
+                break;
+            case 3:
+                document.write("Noodles is for ₹150 \n");
+                document.write("\n Available in half and full size");
+                break;
+            case 4:
+                document.write("Salad is for ₹120 \n");
+                document.write("\n Available in small and large size");
+                break;
+            default:
+                console.log("Invalid choice!");
+                break;
+        }
+    </script>
+</body>
+</html>
